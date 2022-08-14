@@ -2,7 +2,7 @@
 
 ### Nombre: A-Team 
 ### Numero: Equipo 8
-### Tutor: 
+### Tutor: Erick Julián Coral - ej.coral@uniandes.edu.co
 
 ## Conformación
 
@@ -16,7 +16,7 @@
 ## Reglas de funcionamiento
 
 | Regla | Descripción |
-| -----  ----------- |
+| ----- | ----------- |
 | R1    | Realizar diferentes reuniones semanales, lunes y jueves para ver los entregables de la semana, sabados y domingos para realizar el contenido y las entregas            |
 | R2   | Asistir a todas las reuniones acordadas, de lo contrario, proponer con tiempo suficiente una nueva fecha próxima para realizar la reunión            |
 | R3  | Realizar en completitud y forma integra los trabajos asignados            |
