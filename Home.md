@@ -3,9 +3,9 @@
 
 ## Semana 1 - Entendimiento del problema
 
-### [Conformación de equipo de trabajo](Conformación-equipo)
-### [Entendimiento del problema](entendimiento)
-### [Requisitos funcionales de alto nivel](Requisitos-funcional-alto-nivel)
+### [Conformación de equipo de trabajo](semana1-conformacion-equipo)
+### [Entendimiento del problema](semana1-entendimiento)
+### [Requisitos funcionales de alto nivel](semana1-requisitos-funcional-alto-nivel)
 ---
 ## Semana 2 - Visión, alcance y estratégia de solución
 
