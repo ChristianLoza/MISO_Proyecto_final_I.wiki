@@ -3,7 +3,7 @@
 
 ## Semana 1 - Entendimiento del problema
 
-### [Conformación de equipo de trabajo](Conformación-de-equipo)
+### [Conformación de equipo de trabajo](Conformación-equipo)
 ### [Entendimiento del problema](semana1-entendimiento)
 ### [Requisitos funcionales de alto nivel](semana1-requisitos-funcional-alto-nivel)
 ---
