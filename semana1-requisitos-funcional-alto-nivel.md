@@ -9,5 +9,4 @@
 [Plantilla-Acta-de-Constitucion.docx.pdf](https://github.com/ChristianLoza/MISO_Proyecto_final_I/files/9334897/Plantilla-Acta-de-Constitucion.docx.pdf)
 
 ## Enlace de video
-https://uniandes-my.sharepoint.com/:v:/g/personal/m_ninos_uniandes_edu_co/EcRdJAxzfJVEhdZvYjbHsgEBzJehKcJ9jxlL-k9Gsk0iSQ
-
+https://uniandes.voicethread.com/share/20477848/
