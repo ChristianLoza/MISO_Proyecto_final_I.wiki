@@ -7,12 +7,12 @@
 
 ## Conformación
 
-| Apellidos | Nombres | Correo @uniandes | 
-| --------- | ------- | ---------------- | 
-|Niño Suárez|Miguel Angel| m.ninos@uniandes.edu.co| 
-|Luis Alfredo |Leon Britto |l.leonb@uniandes.edu.co |
-|Loza Peralta |Christian| c.loza@uniandes.edu.co|
-|Acero Joya|Félix|acerofel@uniandes.edu.co| 
+| Apellidos | Nombres | Correo @uniandes |Tareas| 
+| --------- | ------- | ---------------- |-----------| 
+|Niño Suárez|Miguel Angel| m.ninos@uniandes.edu.co| Revisar y realizar la entrega semanal|
+|Luis Alfredo |Leon Britto |l.leonb@uniandes.edu.co | Creación y carga de video|
+|Loza Peralta |Christian| c.loza@uniandes.edu.co| Actualizar Wiki|
+|Acero Joya|Félix|acerofel@uniandes.edu.co| Actualizar Jira|
 
 ## Reglas de funcionamiento
 
