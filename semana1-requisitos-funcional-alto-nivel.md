@@ -5,3 +5,6 @@
 ## Tabla de funcionalidades según el plan 
 <img width="1518" alt="MicrosoftTeams-image (1)" src="https://user-images.githubusercontent.com/15898160/184570682-99ee8c42-f9a7-4a97-9ca2-1b285207444c.png">
 
+## Acta de constitución
+[Plantilla-Acta-de-Constitucion.docx.pdf](https://github.com/ChristianLoza/MISO_Proyecto_final_I/files/9334897/Plantilla-Acta-de-Constitucion.docx.pdf)
+
