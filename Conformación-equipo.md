@@ -3,7 +3,6 @@
 ### Nombre: A-Team 
 ### Numero: Equipo 8
 ### Tutor: Erick Julián Coral - ej.coral@uniandes.edu.co
-### Tablero de control: https://m-ninos.atlassian.net/jira/software/projects/MISO/boards/2
 
 ## Conformación
 
