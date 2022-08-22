@@ -9,9 +9,11 @@
 ---
 ## Semana 2 - Visión, alcance y estratégia de solución
 
-### [Requisitos de calidad de alto nivel](semana2-requisitocalidad-alto-nivel)
-### [Vision de arquitectura](semana2-vision-arquitectura)
-### [Restricciones](semana2-restricciones)
+### [Hoja de trabajo - Restricciones objetivos y requisitos](Semana2----Hoja-de-trabajo-con-objetivos,-restricciones-y-requisitos-de-calidad)
+### [Documento de estrategia de pruebas](Semana2---Documento-de-estrategia-de-pruebas)
+### [Documento de alcance](Semana2---Documento-del-alcance)
+### [Documento Semana 2](Semana2---Entrega-semana-2)
+### [Documento Visión de arquitectura](Semana2---Visión-de-arquitectura)
 ---
 ## Semana 3 - Refinamiento de requisitos
 
